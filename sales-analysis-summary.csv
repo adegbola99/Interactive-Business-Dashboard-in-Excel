@@ -1,0 +1,38 @@
+scope,segment,completed_orders,revenue_usd,estimated_profit_usd,estimated_margin_pct,all_transactions,returned_transactions,recorded_return_share_pct
+Overall completed financials and all-record status,All records,291,777888,272337,35.01,560,269,48.04
+Category,Books,73,196316,89768,45.73,123,50,40.65
+Category,Apparel,67,185549,51260,27.63,117,50,42.74
+Category,Electronics,54,152659,39012,25.55,112,58,51.79
+Category,Groceries,55,136602,61683,45.16,113,58,51.33
+Category,Home Decor,42,106762,30614,28.67,95,53,55.79
+Country label - geographic validation required,Nigeria,81,186452,63640,34.13,,,
+Country label - geographic validation required,Australia,61,154763,54185,35.01,,,
+Country label - geographic validation required,United Kingdom,54,150734,56743,37.64,,,
+Country label - geographic validation required,China,44,130623,46153,35.33,,,
+Country label - geographic validation required,United States,31,100555,32529,32.35,,,
+Country label - geographic validation required,Brazil,13,40336,14470,35.87,,,
+Country label - geographic validation required,Antarctica,7,14425,4617,32.01,,,
+Calendar month,2024-01,13,43218,15977,36.97,,,
+Calendar month,2024-02,7,14901,5637,37.83,,,
+Calendar month,2024-03,11,29116,9248,31.76,,,
+Calendar month,2024-04,11,29507,8175,27.71,,,
+Calendar month,2024-05,12,23383,7304,31.24,,,
+Calendar month,2024-06,15,38308,14782,38.59,,,
+Calendar month,2024-07,20,48270,16398,33.97,,,
+Calendar month,2024-08,9,26571,10025,37.73,,,
+Calendar month,2024-09,14,22807,8855,38.83,,,
+Calendar month,2024-10,13,21355,7805,36.55,,,
+Calendar month,2024-11,12,40052,14942,37.31,,,
+Calendar month,2024-12,16,49173,16246,33.04,,,
+Calendar month,2025-01,11,38913,14312,36.78,,,
+Calendar month,2025-02,15,36778,10786,29.33,,,
+Calendar month,2025-03,9,23027,7658,33.26,,,
+Calendar month,2025-04,15,46158,15017,32.53,,,
+Calendar month,2025-05,10,24340,9010,37.02,,,
+Calendar month,2025-06,9,26564,12029,45.28,,,
+Calendar month,2025-07,12,31407,10920,34.77,,,
+Calendar month,2025-08,13,34320,10073,29.35,,,
+Calendar month,2025-09,10,24486,9299,37.98,,,
+Calendar month,2025-10,10,38238,12095,31.63,,,
+Calendar month,2025-11,9,18696,7735,41.37,,,
+Calendar month,2025-12,15,48300,18009,37.29,,,

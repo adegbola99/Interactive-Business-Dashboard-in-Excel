@@ -1,0 +1,561 @@
+SourceRow,TransactionId,ProductCategory,ProductName,OrderDate,DeliveredDate,Quantity,UnitPriceUsd,Status,CountryLabel,PaymentMethod,CostPercentage,DeliveryDays,RevenueUsd,EstimatedCostUsd,EstimatedProfitUsd
+2,TX000001,Electronics,Smartphone,2024-05-20,2024-05-24,4,238,Completed,Australia,Mobile Money,0.75,4,952,714,238
+3,TX000002,Books,Fiction,2024-10-29,2024-11-04,7,42,Completed,Australia,Credit Card,0.5,6,294,147,147
+4,TX000003,Apparel,Sneakers,2024-10-28,2024-11-07,5,838,Completed,United Kingdom,Credit Card,0.75,10,4190,3143,1047
+5,TX000004,Groceries,Cereal,2024-05-22,2024-05-27,3,230,Completed,United Kingdom,Credit Card,0.55,5,690,380,310
+6,TX000005,Electronics,Headphones,2024-10-01,2024-10-17,2,954,Returned,China,Cash,0.65,16,1908,1240,668
+7,TX000006,Home Decor,Vase,2024-07-04,2024-07-10,10,206,Completed,Nigeria,Cash,0.75,6,2060,1545,515
+8,TX000007,Groceries,Cereal,2024-03-24,2024-04-05,6,373,Returned,Australia,Cash,0.55,12,2238,1231,1007
+9,TX000008,Electronics,Camera,2024-11-21,2024-12-01,3,556,Completed,Nigeria,Credit Card,0.8,10,1668,1334,334
+10,TX000009,Groceries,Milk,2024-05-18,2024-05-22,9,234,Completed,Nigeria,Credit Card,0.5,4,2106,1053,1053
+11,TX000010,Apparel,T-Shirt,2024-06-10,2024-06-25,7,284,Returned,Australia,Credit Card,0.65,15,1988,1292,696
+12,TX000011,Home Decor,Curtains,2024-12-01,2024-12-10,8,415,Completed,Nigeria,Cash,0.65,9,3320,2158,1162
+13,TX000012,Books,Children's Book,2024-07-04,2024-07-07,4,151,Completed,Nigeria,Credit Card,0.6,3,604,362,242
+14,TX000013,Electronics,Smartphone,2024-03-19,2024-03-29,3,821,Returned,Nigeria,Bank Transfer,0.75,10,2463,1847,616
+15,TX000014,Electronics,Headphones,2024-07-14,2024-07-28,10,489,Returned,Nigeria,Cash,0.65,14,4890,3179,1711
+16,TX000015,Electronics,Smartphone,2024-12-15,2024-12-24,9,778,Completed,United States,Cash,0.75,9,7002,5252,1750
+17,TX000016,Home Decor,Wall Art,2024-03-21,2024-03-29,8,13,Returned,Nigeria,Bank Transfer,0.7,8,104,73,31
+18,TX000017,Apparel,Dress,2024-02-24,2024-03-03,5,871,Returned,Nigeria,Mobile Money,0.7,8,4355,3049,1306
+19,TX000018,Apparel,Jeans,2024-07-10,2024-07-19,3,562,Completed,United Kingdom,Bank Transfer,0.7,9,1686,1180,506
+20,TX000019,Books,Biography,2024-09-07,2024-09-17,1,124,Completed,United States,Mobile Money,0.55,10,124,68,56
+21,TX000020,Electronics,Laptop,2024-10-17,2024-10-23,2,97,Completed,Nigeria,Bank Transfer,0.85,6,194,165,29
+22,TX000021,Books,Children's Book,2024-07-04,2024-07-07,4,151,Completed,Nigeria,Mobile Money,0.6,3,604,362,242
+23,TX000022,Books,Cookbook,2024-08-04,2024-08-16,4,961,Returned,Nigeria,Mobile Money,0.65,12,3844,2499,1345
+24,TX000023,Home Decor,Wall Art,2024-12-09,2024-12-12,6,458,Completed,Nigeria,Credit Card,0.7,3,2748,1924,824
+25,TX000024,Apparel,Jeans,2024-02-02,2024-02-12,6,31,Completed,Nigeria,Cash,0.7,10,186,130,56
+26,TX000025,Books,Non-Fiction,2024-01-04,2024-01-15,2,734,Completed,Nigeria,Bank Transfer,0.5,11,1468,734,734
+27,TX000026,Electronics,Smartphone,2024-06-18,2024-06-29,2,536,Returned,Australia,Mobile Money,0.75,11,1072,804,268
+28,TX000027,Groceries,Milk,2024-08-27,2024-08-30,1,200,Completed,Nigeria,Bank Transfer,0.5,3,200,100,100
+29,TX000028,Books,Fiction,2024-01-26,2024-02-07,9,866,Completed,Australia,Cash,0.5,12,7794,3897,3897
+30,TX000029,Apparel,Sneakers,2024-09-05,2024-09-19,8,228,Completed,United Kingdom,Cash,0.75,14,1824,1368,456
+31,TX000030,Groceries,Juice,2024-12-04,2024-12-11,8,168,Completed,Australia,Credit Card,0.55,7,1344,739,605
+32,TX000031,Electronics,Camera,2024-10-04,2024-10-07,1,775,Completed,United States,Credit Card,0.8,3,775,620,155
+33,TX000032,Books,Children's Book,2024-09-14,2024-09-19,9,171,Completed,Australia,Cash,0.6,5,1539,923,616
+34,TX000033,Electronics,Camera,2024-05-06,2024-05-19,10,618,Completed,Australia,Bank Transfer,0.8,13,6180,4944,1236
+35,TX000034,Groceries,Juice,2024-10-16,2024-10-21,9,333,Returned,United States,Bank Transfer,0.55,5,2997,1648,1349
+36,TX000035,Home Decor,Table Lamp,2024-01-05,2024-01-10,8,646,Completed,Nigeria,Bank Transfer,0.75,5,5168,3876,1292
+37,TX000036,Books,Non-Fiction,2024-09-16,2024-09-21,5,496,Completed,United States,Mobile Money,0.5,5,2480,1240,1240
+38,TX000037,Home Decor,Cushion,2024-03-21,2024-04-04,8,863,Returned,Nigeria,Bank Transfer,0.65,14,6904,4488,2416
+39,TX000038,Books,Fiction,2024-12-07,2024-12-19,9,316,Completed,Nigeria,Mobile Money,0.5,12,2844,1422,1422
+40,TX000039,Home Decor,Table Lamp,2024-02-24,2024-02-29,9,169,Returned,United States,Cash,0.75,5,1521,1141,380
+41,TX000040,Apparel,Jacket,2024-04-14,2024-04-28,5,527,Completed,China,Credit Card,0.8,14,2635,2108,527
+42,TX000041,Electronics,Headphones,2024-05-21,2024-05-25,1,13,Returned,United States,Cash,0.65,4,13,8,5
+43,TX000042,Home Decor,Curtains,2024-08-14,2024-08-21,9,732,Completed,China,Cash,0.65,7,6588,4282,2306
+44,TX000043,Electronics,Smartphone,2024-12-19,2024-12-25,3,568,Returned,Australia,Bank Transfer,0.75,6,1704,1278,426
+45,TX000044,Books,Non-Fiction,2024-08-08,2024-08-12,3,52,Completed,United States,Bank Transfer,0.5,4,156,78,78
+46,TX000045,Home Decor,Curtains,2024-12-15,2024-12-26,4,692,Returned,Australia,Credit Card,0.65,11,2768,1799,969
+47,TX000046,Apparel,T-Shirt,2024-07-14,2024-07-22,1,889,Completed,China,Mobile Money,0.65,8,889,578,311
+48,TX000047,Books,Biography,2024-01-15,2024-01-18,2,908,Returned,United States,Bank Transfer,0.55,3,1816,999,817
+49,TX000048,Electronics,Headphones,2024-01-01,2024-01-15,9,957,Returned,United Kingdom,Bank Transfer,0.65,14,8613,5598,3015
+50,TX000049,Apparel,Jacket,2024-08-08,2024-08-15,2,981,Returned,Nigeria,Credit Card,0.8,7,1962,1570,392
+51,TX000050,Groceries,Cereal,2024-10-10,2024-10-13,3,206,Returned,China,Credit Card,0.55,3,618,340,278
+52,TX000051,Groceries,Milk,2024-12-11,2024-12-21,4,533,Returned,China,Bank Transfer,0.5,10,2132,1066,1066
+53,TX000052,Electronics,Tablet,2024-09-20,2024-09-27,10,353,Returned,Australia,Bank Transfer,0.7,7,3530,2471,1059
+54,TX000053,Books,Fiction,2024-08-21,2024-09-01,7,917,Completed,Nigeria,Mobile Money,0.5,11,6419,3210,3209
+55,TX000054,Groceries,Milk,2024-07-23,2024-07-29,4,161,Completed,Nigeria,Bank Transfer,0.5,6,644,322,322
+56,TX000055,Groceries,Pasta,2024-03-31,2024-04-05,9,485,Completed,Australia,Credit Card,0.6,5,4365,2619,1746
+57,TX000056,Electronics,Headphones,2024-03-09,2024-03-13,8,693,Returned,Nigeria,Mobile Money,0.65,4,5544,3604,1940
+58,TX000057,Apparel,Sneakers,2024-08-18,2024-08-28,5,779,Returned,Australia,Cash,0.75,10,3895,2921,974
+59,TX000058,Groceries,Pasta,2024-05-20,2024-05-31,8,89,Completed,Nigeria,Credit Card,0.6,11,712,427,285
+60,TX000059,Home Decor,Cushion,2024-06-12,2024-06-16,9,92,Completed,Australia,Credit Card,0.65,4,828,538,290
+61,TX000060,Apparel,Jacket,2024-08-11,2024-08-25,8,39,Returned,China,Credit Card,0.8,14,312,250,62
+62,TX000061,Books,Cookbook,2024-12-05,2024-12-12,1,95,Completed,Nigeria,Mobile Money,0.65,7,95,62,33
+63,TX000062,Electronics,Headphones,2024-01-10,2024-01-14,9,63,Returned,United States,Mobile Money,0.65,4,567,369,198
+64,TX000063,Electronics,Smartphone,2024-01-16,2024-01-29,4,214,Returned,United Kingdom,Mobile Money,0.75,13,856,642,214
+65,TX000064,Apparel,Jeans,2024-03-05,2024-03-14,8,695,Completed,Australia,Credit Card,0.7,9,5560,3892,1668
+66,TX000065,Groceries,Cereal,2024-07-07,2024-07-15,3,630,Completed,Nigeria,Mobile Money,0.55,8,1890,1040,850
+67,TX000066,Home Decor,Table Lamp,2024-10-23,2024-11-04,1,961,Returned,United States,Mobile Money,0.75,12,961,721,240
+68,TX000067,Groceries,Milk,2024-04-11,2024-04-24,2,616,Completed,Nigeria,Mobile Money,0.5,13,1232,616,616
+69,TX000068,Home Decor,Vase,2024-03-02,2024-03-13,10,811,Returned,Australia,Mobile Money,0.75,11,8110,6083,2027
+70,TX000069,Groceries,Rice,2024-08-09,2024-08-15,6,660,Returned,United Kingdom,Credit Card,0.6,6,3960,2376,1584
+71,TX000070,Apparel,Sneakers,2024-03-31,2024-04-13,9,998,Returned,Nigeria,Cash,0.75,13,8982,6737,2245
+72,TX000071,Books,Biography,2024-10-11,2024-10-17,1,539,Completed,Australia,Bank Transfer,0.55,6,539,296,243
+73,TX000072,Books,Biography,2024-08-30,2024-09-12,9,553,Returned,United States,Bank Transfer,0.55,13,4977,2737,2240
+74,TX000073,Books,Biography,2024-06-29,2024-07-13,8,287,Completed,United States,Cash,0.55,14,2296,1263,1033
+75,TX000074,Electronics,Laptop,2024-06-10,2024-06-19,2,770,Completed,Nigeria,Bank Transfer,0.85,9,1540,1309,231
+76,TX000075,Electronics,Laptop,2024-05-31,2024-06-14,4,379,Completed,Australia,Cash,0.85,14,1516,1289,227
+77,TX000076,Books,Non-Fiction,2024-05-20,2024-05-26,1,65,Returned,Nigeria,Cash,0.5,6,65,33,32
+78,TX000077,Groceries,Cereal,2024-04-04,2024-04-15,1,268,Completed,United Kingdom,Mobile Money,0.55,11,268,147,121
+79,TX000078,Electronics,Headphones,2024-09-08,2024-09-21,2,600,Completed,Nigeria,Cash,0.65,13,1200,780,420
+80,TX000079,Groceries,Cereal,2024-10-28,2024-11-04,7,322,Completed,Nigeria,Cash,0.55,7,2254,1240,1014
+81,TX000080,Books,Fiction,2024-04-16,2024-04-22,4,280,Completed,Nigeria,Credit Card,0.5,6,1120,560,560
+82,TX000081,Books,Children's Book,2024-05-29,2024-06-12,1,247,Returned,United States,Cash,0.6,14,247,148,99
+83,TX000082,Groceries,Rice,2024-12-17,2024-12-30,4,956,Returned,United States,Credit Card,0.6,13,3824,2294,1530
+84,TX000083,Apparel,T-Shirt,2024-01-31,2024-02-14,3,821,Returned,United States,Mobile Money,0.65,14,2463,1601,862
+85,TX000084,Books,Biography,2024-08-12,2024-08-17,2,489,Returned,Nigeria,Cash,0.55,5,978,538,440
+86,TX000085,Groceries,Cereal,2024-09-13,2024-09-25,9,515,Returned,China,Mobile Money,0.55,12,4635,2549,2086
+87,TX000086,Electronics,Headphones,2024-06-14,2024-06-19,10,266,Completed,Australia,Mobile Money,0.65,5,2660,1729,931
+88,TX000087,Books,Children's Book,2024-05-22,2024-06-01,3,609,Completed,China,Mobile Money,0.6,10,1827,1096,731
+89,TX000088,Groceries,Cereal,2024-07-28,2024-08-01,6,338,Completed,Nigeria,Mobile Money,0.55,4,2028,1115,913
+90,TX000089,Home Decor,Wall Art,2024-12-21,2024-12-24,8,305,Returned,Nigeria,Credit Card,0.7,3,2440,1708,732
+91,TX000090,Books,Fiction,2024-12-02,2024-12-15,9,483,Completed,China,Credit Card,0.5,13,4347,2174,2173
+92,TX000091,Books,Biography,2024-11-14,2024-11-18,8,650,Completed,China,Cash,0.55,4,5200,2860,2340
+93,TX000092,Home Decor,Vase,2024-03-08,2024-03-22,5,458,Completed,Nigeria,Mobile Money,0.75,14,2290,1718,572
+94,TX000093,Electronics,Camera,2024-05-02,2024-05-13,3,328,Returned,Nigeria,Mobile Money,0.8,11,984,787,197
+95,TX000094,Apparel,Sneakers,2024-10-09,2024-10-16,3,402,Returned,Australia,Bank Transfer,0.75,7,1206,905,301
+96,TX000095,Electronics,Tablet,2024-06-01,2024-06-13,10,603,Completed,Nigeria,Bank Transfer,0.7,12,6030,4221,1809
+97,TX000096,Electronics,Camera,2024-08-21,2024-09-02,1,749,Returned,Australia,Mobile Money,0.8,12,749,599,150
+98,TX000097,Apparel,T-Shirt,2024-08-28,2024-09-04,5,356,Returned,Nigeria,Mobile Money,0.65,7,1780,1157,623
+99,TX000098,Electronics,Tablet,2024-12-11,2024-12-23,9,399,Returned,United States,Mobile Money,0.7,12,3591,2514,1077
+100,TX000099,Electronics,Camera,2024-02-05,2024-02-09,4,656,Completed,Nigeria,Cash,0.8,4,2624,2099,525
+101,TX000100,Electronics,Headphones,2024-02-20,2024-02-24,2,464,Completed,Australia,Credit Card,0.65,4,928,603,325
+102,TX000101,Electronics,Tablet,2024-01-29,2024-02-05,5,377,Completed,United States,Credit Card,0.7,7,1885,1320,565
+103,TX000102,Apparel,Dress,2024-07-29,2024-08-09,10,708,Completed,United Kingdom,Cash,0.7,11,7080,4956,2124
+104,TX000103,Apparel,T-Shirt,2024-11-17,2024-11-23,1,326,Completed,United Kingdom,Bank Transfer,0.65,6,326,212,114
+105,TX000104,Books,Biography,2024-03-08,2024-03-18,2,941,Returned,United States,Cash,0.55,10,1882,1035,847
+106,TX000105,Groceries,Pasta,2024-04-12,2024-04-21,3,815,Returned,Nigeria,Cash,0.6,9,2445,1467,978
+107,TX000106,Home Decor,Table Lamp,2024-08-27,2024-09-03,2,154,Returned,United Kingdom,Cash,0.75,7,308,231,77
+108,TX000107,Books,Fiction,2024-08-20,2024-08-30,6,698,Returned,Nigeria,Cash,0.5,10,4188,2094,2094
+109,TX000108,Groceries,Cereal,2024-02-25,2024-03-02,4,492,Returned,Australia,Mobile Money,0.55,6,1968,1082,886
+110,TX000109,Home Decor,Vase,2024-04-23,2024-04-28,2,660,Returned,United Kingdom,Bank Transfer,0.75,5,1320,990,330
+111,TX000110,Groceries,Pasta,2024-07-04,2024-07-11,2,712,Returned,United States,Mobile Money,0.6,7,1424,854,570
+112,TX000111,Home Decor,Table Lamp,2024-07-22,2024-07-26,5,204,Completed,Australia,Bank Transfer,0.75,4,1020,765,255
+113,TX000112,Apparel,Dress,2024-01-11,2024-01-17,1,815,Completed,United States,Mobile Money,0.7,6,815,571,244
+114,TX000113,Books,Non-Fiction,2024-02-05,2024-02-13,9,222,Completed,Nigeria,Credit Card,0.5,8,1998,999,999
+115,TX000114,Home Decor,Curtains,2024-11-01,2024-11-09,1,293,Completed,United Kingdom,Cash,0.65,8,293,190,103
+116,TX000115,Books,Biography,2024-03-30,2024-04-05,2,686,Completed,United Kingdom,Mobile Money,0.55,6,1372,755,617
+117,TX000116,Groceries,Cereal,2024-09-19,2024-09-29,10,121,Completed,China,Cash,0.55,10,1210,666,544
+118,TX000117,Books,Fiction,2024-12-03,2024-12-07,9,318,Completed,China,Credit Card,0.5,4,2862,1431,1431
+119,TX000118,Groceries,Milk,2024-08-06,2024-08-17,2,512,Completed,Nigeria,Mobile Money,0.5,11,1024,512,512
+120,TX000119,Electronics,Tablet,2024-11-07,2024-11-12,3,77,Returned,Australia,Cash,0.7,5,231,162,69
+121,TX000120,Groceries,Juice,2024-11-05,2024-11-09,7,111,Returned,United Kingdom,Bank Transfer,0.55,4,777,427,350
+122,TX000121,Groceries,Milk,2024-07-31,2024-08-05,2,330,Returned,China,Bank Transfer,0.5,5,660,330,330
+123,TX000122,Home Decor,Cushion,2024-03-19,2024-03-23,8,78,Completed,Australia,Credit Card,0.65,4,624,406,218
+124,TX000123,Groceries,Rice,2024-07-09,2024-07-13,3,579,Returned,Australia,Credit Card,0.6,4,1737,1042,695
+125,TX000124,Books,Biography,2024-12-09,2024-12-23,2,430,Returned,United States,Bank Transfer,0.55,14,860,473,387
+126,TX000125,Electronics,Tablet,2024-11-03,2024-11-24,5,370,Returned,Australia,Mobile Money,0.7,21,1850,1295,555
+127,TX000126,Books,Biography,2024-02-28,2024-03-03,5,597,Returned,Australia,Bank Transfer,0.55,4,2985,1642,1343
+128,TX000127,Books,Cookbook,2024-12-11,2024-12-19,9,36,Completed,Nigeria,Bank Transfer,0.65,8,324,211,113
+129,TX000128,Apparel,Jacket,2024-12-25,2025-01-03,5,953,Completed,United States,Mobile Money,0.8,9,4765,3812,953
+130,TX000129,Apparel,Jeans,2024-10-16,2024-10-19,7,81,Completed,Australia,Credit Card,0.7,3,567,397,170
+131,TX000130,Home Decor,Cushion,2024-10-17,2024-10-29,10,96,Completed,Australia,Cash,0.65,12,960,624,336
+132,TX000131,Books,Children's Book,2024-07-31,2024-08-03,5,230,Completed,United Kingdom,Credit Card,0.6,3,1150,690,460
+133,TX000132,Books,Biography,2024-01-24,2024-02-07,4,414,Completed,Nigeria,Mobile Money,0.55,14,1656,911,745
+134,TX000133,Electronics,Smartphone,2024-09-11,2024-09-24,7,189,Returned,Australia,Credit Card,0.75,13,1323,992,331
+135,TX000134,Groceries,Cereal,2024-02-28,2024-03-05,7,31,Returned,United States,Credit Card,0.55,6,217,119,98
+136,TX000135,Books,Children's Book,2024-09-25,2024-10-07,2,415,Returned,United Kingdom,Cash,0.6,12,830,498,332
+137,TX000136,Home Decor,Curtains,2024-06-19,2024-06-26,3,88,Returned,Nigeria,Mobile Money,0.65,7,264,172,92
+138,TX000137,Books,Non-Fiction,2024-06-27,2024-07-05,6,754,Completed,United Kingdom,Mobile Money,0.5,8,4524,2262,2262
+139,TX000138,Electronics,Laptop,2024-05-11,2024-05-23,4,187,Returned,Nigeria,Mobile Money,0.85,12,748,636,112
+140,TX000139,Electronics,Laptop,2024-11-17,2024-11-27,8,485,Returned,United Kingdom,Bank Transfer,0.85,10,3880,3298,582
+141,TX000140,Groceries,Juice,2024-11-25,2024-11-28,10,340,Completed,United Kingdom,Cash,0.55,3,3400,1870,1530
+142,TX000141,Groceries,Rice,2024-08-28,2024-09-08,8,656,Returned,United States,Mobile Money,0.6,11,5248,3149,2099
+143,TX000142,Electronics,Tablet,2024-09-16,2024-09-20,2,327,Completed,China,Bank Transfer,0.7,4,654,458,196
+144,TX000143,Electronics,Tablet,2024-05-26,2024-06-01,2,670,Returned,United Kingdom,Credit Card,0.7,6,1340,938,402
+145,TX000144,Books,Non-Fiction,2024-06-13,2024-06-18,10,497,Completed,Nigeria,Bank Transfer,0.5,5,4970,2485,2485
+146,TX000145,Groceries,Rice,2024-06-24,2024-07-03,2,526,Completed,Nigeria,Cash,0.6,9,1052,631,421
+147,TX000146,Home Decor,Cushion,2024-07-17,2024-07-31,7,803,Completed,United States,Mobile Money,0.65,14,5621,3654,1967
+148,TX000147,Home Decor,Wall Art,2024-03-07,2024-03-13,10,735,Returned,Australia,Credit Card,0.7,6,7350,5145,2205
+149,TX000148,Groceries,Cereal,2024-03-06,2024-03-11,9,105,Returned,Nigeria,Bank Transfer,0.55,5,945,520,425
+150,TX000149,Apparel,Jeans,2024-03-11,2024-03-16,3,89,Returned,United States,Bank Transfer,0.7,5,267,187,80
+151,TX000150,Books,Cookbook,2024-01-20,2024-01-25,6,907,Completed,United Kingdom,Mobile Money,0.65,5,5442,3537,1905
+152,TX000151,Books,Children's Book,2024-03-19,2024-03-25,3,195,Completed,United Kingdom,Mobile Money,0.6,6,585,351,234
+153,TX000152,Books,Cookbook,2024-08-02,2024-08-11,3,846,Completed,Australia,Bank Transfer,0.65,9,2538,1650,888
+154,TX000153,Home Decor,Table Lamp,2024-11-24,2024-12-02,8,905,Completed,United States,Bank Transfer,0.75,8,7240,5430,1810
+155,TX000154,Electronics,Tablet,2024-04-24,2024-05-06,1,336,Completed,Australia,Credit Card,0.7,12,336,235,101
+156,TX000155,Apparel,T-Shirt,2024-05-26,2024-06-09,8,722,Returned,United Kingdom,Cash,0.65,14,5776,3754,2022
+157,TX000156,Electronics,Smartphone,2024-09-12,2024-09-23,10,558,Returned,Australia,Mobile Money,0.75,11,5580,4185,1395
+158,TX000157,Apparel,Jeans,2024-05-29,2024-06-03,7,11,Completed,Nigeria,Mobile Money,0.7,5,77,54,23
+159,TX000158,Books,Children's Book,2024-04-05,2024-04-14,2,546,Returned,United States,Cash,0.6,9,1092,655,437
+160,TX000159,Books,Cookbook,2024-09-16,2024-09-23,9,30,Completed,China,Mobile Money,0.65,7,270,176,94
+161,TX000160,Apparel,T-Shirt,2024-10-24,2024-11-12,6,146,Returned,Australia,Credit Card,0.65,19,876,569,307
+162,TX000161,Home Decor,Curtains,2024-12-16,2024-12-20,8,722,Completed,China,Bank Transfer,0.65,4,5776,3754,2022
+163,TX000162,Electronics,Headphones,2024-01-19,2024-02-02,5,216,Completed,Australia,Bank Transfer,0.65,14,1080,702,378
+164,TX000163,Electronics,Laptop,2024-05-26,2024-06-02,6,892,Returned,United Kingdom,Credit Card,0.85,7,5352,4549,803
+165,TX000164,Electronics,Headphones,2024-02-10,2024-02-18,7,626,Returned,United Kingdom,Cash,0.65,8,4382,2848,1534
+166,TX000165,Electronics,Tablet,2024-11-10,2024-11-24,7,291,Completed,Nigeria,Credit Card,0.7,14,2037,1426,611
+167,TX000166,Groceries,Cereal,2024-09-19,2024-10-09,3,985,Returned,Australia,Cash,0.55,20,2955,1625,1330
+168,TX000167,Books,Children's Book,2024-10-14,2024-10-27,2,278,Returned,United Kingdom,Mobile Money,0.6,13,556,334,222
+169,TX000168,Groceries,Pasta,2024-11-09,2024-11-16,5,720,Completed,China,Credit Card,0.6,7,3600,2160,1440
+170,TX000169,Apparel,T-Shirt,2024-08-19,2024-09-01,3,930,Completed,Nigeria,Cash,0.65,13,2790,1814,976
+171,TX000170,Apparel,Jeans,2024-07-04,2024-07-17,9,239,Completed,Australia,Cash,0.7,13,2151,1506,645
+172,TX000171,Books,Non-Fiction,2024-11-09,2024-11-22,2,77,Returned,United States,Credit Card,0.5,13,154,77,77
+173,TX000172,Groceries,Juice,2024-07-29,2024-08-08,7,853,Completed,Nigeria,Mobile Money,0.55,10,5971,3284,2687
+174,TX000173,Home Decor,Table Lamp,2024-08-18,2024-08-25,8,706,Completed,Nigeria,Mobile Money,0.75,7,5648,4236,1412
+175,TX000174,Books,Cookbook,2024-04-03,2024-04-11,3,453,Completed,Nigeria,Cash,0.65,8,1359,883,476
+176,TX000175,Apparel,Jacket,2024-11-10,2024-11-18,9,105,Returned,Nigeria,Cash,0.8,8,945,756,189
+177,TX000176,Books,Non-Fiction,2024-03-28,2024-04-08,10,747,Returned,Nigeria,Cash,0.5,11,7470,3735,3735
+178,TX000177,Apparel,Dress,2024-08-01,2024-08-11,10,664,Returned,Australia,Bank Transfer,0.7,10,6640,4648,1992
+179,TX000178,Groceries,Pasta,2024-06-23,2024-06-27,10,157,Returned,United States,Bank Transfer,0.6,4,1570,942,628
+180,TX000179,Apparel,Sneakers,2024-03-03,2024-03-15,5,470,Completed,Australia,Bank Transfer,0.75,12,2350,1763,587
+181,TX000180,Apparel,Jacket,2024-07-06,2024-07-16,7,384,Completed,Australia,Mobile Money,0.8,10,2688,2150,538
+182,TX000181,Books,Children's Book,2024-10-08,2024-10-12,5,855,Completed,Nigeria,Cash,0.6,4,4275,2565,1710
+183,TX000182,Apparel,Jeans,2024-11-04,2024-11-16,9,421,Completed,Nigeria,Mobile Money,0.7,12,3789,2652,1137
+184,TX000183,Apparel,Dress,2024-09-20,2024-09-27,3,345,Completed,Nigeria,Bank Transfer,0.7,7,1035,725,310
+185,TX000184,Groceries,Juice,2024-06-02,2024-06-15,10,354,Returned,Nigeria,Bank Transfer,0.55,13,3540,1947,1593
+186,TX000185,Electronics,Headphones,2024-10-25,2024-11-06,5,825,Returned,Nigeria,Mobile Money,0.65,12,4125,2681,1444
+187,TX000186,Groceries,Cereal,2024-12-01,2024-12-04,10,601,Returned,Australia,Mobile Money,0.55,3,6010,3306,2704
+188,TX000187,Groceries,Pasta,2024-09-25,2024-10-07,10,803,Completed,United Kingdom,Bank Transfer,0.6,12,8030,4818,3212
+189,TX000188,Electronics,Laptop,2024-09-22,2024-10-07,4,584,Returned,United States,Mobile Money,0.85,15,2336,1986,350
+190,TX000189,Groceries,Cereal,2024-03-29,2024-04-03,8,944,Returned,Nigeria,Credit Card,0.55,5,7552,4154,3398
+191,TX000190,Home Decor,Cushion,2024-11-08,2024-11-20,8,206,Returned,Australia,Cash,0.65,12,1648,1071,577
+192,TX000191,Groceries,Cereal,2024-10-13,2024-10-21,5,304,Returned,Australia,Bank Transfer,0.55,8,1520,836,684
+193,TX000192,Electronics,Tablet,2024-12-31,2025-01-14,2,364,Returned,China,Cash,0.7,14,728,510,218
+194,TX000193,Groceries,Pasta,2024-04-13,2024-04-26,9,287,Completed,Nigeria,Credit Card,0.6,13,2583,1550,1033
+195,TX000194,Electronics,Camera,2024-10-27,2024-11-03,4,258,Completed,Australia,Credit Card,0.8,7,1032,826,206
+196,TX000195,Apparel,T-Shirt,2024-02-21,2024-03-06,7,348,Completed,Nigeria,Credit Card,0.65,14,2436,1583,853
+197,TX000196,Apparel,Jacket,2024-06-13,2024-06-17,5,671,Returned,Australia,Mobile Money,0.8,4,3355,2684,671
+198,TX000197,Books,Non-Fiction,2024-09-30,2024-10-06,1,945,Completed,Australia,Bank Transfer,0.5,6,945,473,472
+199,TX000198,Electronics,Headphones,2024-09-10,2024-09-21,3,969,Completed,Nigeria,Cash,0.65,11,2907,1890,1017
+200,TX000199,Apparel,T-Shirt,2024-06-18,2024-06-24,3,758,Returned,China,Cash,0.65,6,2274,1478,796
+201,TX000200,Apparel,T-Shirt,2024-06-21,2024-06-25,5,591,Completed,Nigeria,Mobile Money,0.65,4,2955,1921,1034
+202,TX000201,Books,Children's Book,2024-08-06,2024-08-18,9,345,Returned,Australia,Bank Transfer,0.6,12,3105,1863,1242
+203,TX000202,Groceries,Pasta,2024-08-16,2024-08-29,5,986,Returned,United States,Mobile Money,0.6,13,4930,2958,1972
+204,TX000203,Books,Fiction,2024-05-13,2024-05-20,6,719,Returned,Australia,Bank Transfer,0.5,7,4314,2157,2157
+205,TX000204,Electronics,Headphones,2024-06-06,2024-06-18,3,425,Returned,Nigeria,Bank Transfer,0.65,12,1275,829,446
+206,TX000205,Home Decor,Table Lamp,2024-11-23,2024-11-29,5,386,Completed,Nigeria,Bank Transfer,0.75,6,1930,1448,482
+207,TX000206,Books,Children's Book,2024-10-02,2024-10-09,4,790,Completed,Australia,Credit Card,0.6,7,3160,1896,1264
+208,TX000207,Books,Children's Book,2024-09-27,2024-10-07,6,89,Completed,Nigeria,Credit Card,0.6,10,534,320,214
+209,TX000208,Books,Children's Book,2024-02-29,2024-03-08,4,744,Completed,Nigeria,Credit Card,0.6,8,2976,1786,1190
+210,TX000209,Books,Fiction,2024-10-13,2024-10-25,8,698,Returned,United Kingdom,Bank Transfer,0.5,12,5584,2792,2792
+211,TX000210,Electronics,Headphones,2024-05-10,2024-05-13,1,773,Completed,Australia,Bank Transfer,0.65,3,773,502,271
+212,TX000211,Groceries,Milk,2024-07-12,2024-07-17,7,92,Completed,Nigeria,Mobile Money,0.5,5,644,322,322
+213,TX000212,Home Decor,Table Lamp,2024-04-01,2024-04-12,9,412,Returned,Nigeria,Credit Card,0.75,11,3708,2781,927
+214,TX000213,Apparel,T-Shirt,2024-01-17,2024-01-27,7,639,Completed,United Kingdom,Credit Card,0.65,10,4473,2907,1566
+215,TX000214,Apparel,T-Shirt,2024-02-21,2024-03-05,10,44,Returned,China,Cash,0.65,13,440,286,154
+216,TX000215,Electronics,Laptop,2024-01-23,2024-02-05,7,459,Completed,Australia,Credit Card,0.85,13,3213,2731,482
+217,TX000216,Books,Cookbook,2024-12-10,2024-12-19,6,252,Returned,United States,Cash,0.65,9,1512,983,529
+218,TX000217,Books,Non-Fiction,2024-07-30,2024-08-06,5,291,Returned,Australia,Cash,0.5,7,1455,728,727
+219,TX000218,Apparel,Sneakers,2024-10-11,2024-10-19,8,58,Returned,United States,Bank Transfer,0.75,8,464,348,116
+220,TX000219,Home Decor,Wall Art,2024-07-28,2024-08-09,3,317,Returned,China,Cash,0.7,12,951,666,285
+221,TX000220,Electronics,Camera,2024-04-07,2024-04-19,1,284,Returned,China,Mobile Money,0.8,12,284,227,57
+222,TX000221,Electronics,Smartphone,2024-04-06,2024-04-09,10,751,Completed,Nigeria,Cash,0.75,3,7510,5633,1877
+223,TX000222,Groceries,Pasta,2024-06-19,2024-07-03,5,989,Completed,Australia,Mobile Money,0.6,14,4945,2967,1978
+224,TX000223,Electronics,Headphones,2024-05-04,2024-05-17,10,730,Completed,Australia,Mobile Money,0.65,13,7300,4745,2555
+225,TX000224,Apparel,Jacket,2024-06-09,2024-06-19,7,56,Returned,Nigeria,Cash,0.8,10,392,314,78
+226,TX000225,Apparel,T-Shirt,2024-05-13,2024-05-16,9,967,Returned,Nigeria,Mobile Money,0.65,3,8703,5657,3046
+227,TX000226,Groceries,Cereal,2024-03-19,2024-04-08,4,347,Returned,Australia,Credit Card,0.55,20,1388,763,625
+228,TX000227,Apparel,Sneakers,2024-10-08,2024-10-17,6,273,Returned,United Kingdom,Bank Transfer,0.75,9,1638,1229,409
+229,TX000228,Apparel,Dress,2024-11-24,2024-11-27,1,546,Returned,Australia,Cash,0.7,3,546,382,164
+230,TX000229,Electronics,Smartphone,2024-07-30,2024-08-10,3,872,Completed,Nigeria,Cash,0.75,11,2616,1962,654
+231,TX000230,Apparel,T-Shirt,2024-04-21,2024-04-28,9,476,Returned,United States,Bank Transfer,0.65,7,4284,2785,1499
+232,TX000231,Books,Children's Book,2024-12-03,2024-12-12,8,26,Returned,Australia,Cash,0.6,9,208,125,83
+233,TX000232,Electronics,Camera,2024-12-23,2025-01-05,7,835,Completed,Australia,Bank Transfer,0.8,13,5845,4676,1169
+234,TX000233,Home Decor,Wall Art,2024-02-10,2024-02-23,6,992,Returned,China,Mobile Money,0.7,13,5952,4166,1786
+235,TX000234,Apparel,Jeans,2024-06-02,2024-06-11,2,679,Completed,United Kingdom,Mobile Money,0.7,9,1358,951,407
+236,TX000235,Groceries,Milk,2024-07-12,2024-07-25,9,497,Returned,Australia,Bank Transfer,0.5,13,4473,2237,2236
+237,TX000236,Apparel,T-Shirt,2024-09-12,2024-09-20,7,670,Returned,United Kingdom,Bank Transfer,0.65,8,4690,3049,1641
+238,TX000237,Home Decor,Table Lamp,2024-02-08,2024-02-21,5,930,Returned,Nigeria,Credit Card,0.75,13,4650,3488,1162
+239,TX000238,Electronics,Laptop,2024-06-10,2024-06-19,1,994,Completed,Australia,Mobile Money,0.85,9,994,845,149
+240,TX000239,Books,Biography,2024-07-15,2024-07-28,3,819,Returned,Nigeria,Mobile Money,0.55,13,2457,1351,1106
+241,TX000240,Books,Cookbook,2024-10-31,2024-11-14,7,802,Returned,United States,Credit Card,0.65,14,5614,3649,1965
+242,TX000241,Apparel,T-Shirt,2024-02-12,2024-02-23,5,167,Returned,China,Cash,0.65,11,835,543,292
+243,TX000242,Books,Fiction,2024-11-01,2024-11-06,10,813,Completed,United States,Mobile Money,0.5,5,8130,4065,4065
+244,TX000243,Home Decor,Wall Art,2024-07-17,2024-07-23,2,752,Returned,Nigeria,Credit Card,0.7,6,1504,1053,451
+245,TX000244,Home Decor,Wall Art,2024-02-09,2024-02-13,6,267,Returned,Brazil,Cash,0.7,4,1602,1121,481
+246,TX000245,Home Decor,Vase,2024-07-13,2024-07-19,6,460,Returned,United States,Mobile Money,0.75,6,2760,2070,690
+247,TX000246,Home Decor,Curtains,2024-07-22,2024-07-25,6,308,Returned,Antarctica,Cash,0.65,3,1848,1201,647
+248,TX000247,Electronics,Camera,2024-04-12,2024-04-21,10,568,Completed,Brazil,Bank Transfer,0.8,9,5680,4544,1136
+249,TX000248,Groceries,Pasta,2024-11-20,2024-12-12,5,257,Returned,United States,Bank Transfer,0.6,22,1285,771,514
+250,TX000249,Books,Cookbook,2024-12-20,2024-12-28,7,566,Returned,Brazil,Mobile Money,0.65,8,3962,2575,1387
+251,TX000250,Books,Cookbook,2024-11-22,2024-12-05,2,121,Returned,United Kingdom,Bank Transfer,0.65,13,242,157,85
+252,TX000251,Groceries,Rice,2024-01-06,2024-01-14,2,274,Returned,Brazil,Credit Card,0.6,8,548,329,219
+253,TX000252,Electronics,Headphones,2024-12-22,2024-12-30,8,336,Completed,Brazil,Credit Card,0.65,8,2688,1747,941
+254,TX000253,Electronics,Smartphone,2024-06-24,2024-06-29,2,703,Returned,United Kingdom,Cash,0.75,5,1406,1055,351
+255,TX000254,Electronics,Camera,2024-04-11,2024-04-21,8,616,Completed,China,Cash,0.8,10,4928,3942,986
+256,TX000255,Apparel,Jeans,2024-05-22,2024-06-05,2,601,Completed,Brazil,Credit Card,0.7,14,1202,841,361
+257,TX000256,Home Decor,Cushion,2024-04-10,2024-04-20,8,126,Returned,United States,Mobile Money,0.65,10,1008,655,353
+258,TX000257,Home Decor,Wall Art,2024-11-12,2024-11-24,3,843,Returned,Antarctica,Credit Card,0.7,12,2529,1770,759
+259,TX000258,Electronics,Laptop,2024-07-10,2024-07-14,3,533,Returned,China,Credit Card,0.85,4,1599,1359,240
+260,TX000259,Apparel,Dress,2024-07-15,2024-07-27,7,200,Returned,China,Bank Transfer,0.7,12,1400,980,420
+261,TX000260,Groceries,Juice,2024-01-28,2024-02-07,6,984,Completed,Brazil,Bank Transfer,0.55,10,5904,3247,2657
+262,TX000261,Apparel,Sneakers,2024-10-14,2024-10-28,9,678,Returned,China,Bank Transfer,0.75,14,6102,4577,1525
+263,TX000262,Groceries,Milk,2024-12-29,2025-01-02,8,510,Returned,Brazil,Mobile Money,0.5,4,4080,2040,2040
+264,TX000263,Apparel,Sneakers,2024-10-16,2024-10-29,8,572,Returned,Antarctica,Bank Transfer,0.75,13,4576,3432,1144
+265,TX000264,Electronics,Tablet,2024-10-05,2024-10-09,6,565,Returned,United Kingdom,Bank Transfer,0.7,4,3390,2373,1017
+266,TX000265,Electronics,Laptop,2024-04-17,2024-04-24,10,715,Returned,United States,Cash,0.85,7,7150,6078,1072
+267,TX000266,Groceries,Pasta,2024-11-11,2024-11-24,3,813,Completed,Brazil,Mobile Money,0.6,13,2439,1463,976
+268,TX000267,Home Decor,Cushion,2024-10-20,2024-10-31,5,985,Returned,United Kingdom,Bank Transfer,0.65,11,4925,3201,1724
+269,TX000268,Electronics,Laptop,2024-07-29,2024-08-04,1,293,Returned,United Kingdom,Credit Card,0.85,6,293,249,44
+270,TX000269,Groceries,Cereal,2024-10-24,2024-10-30,1,899,Returned,United Kingdom,Bank Transfer,0.55,6,899,494,405
+271,TX000270,Groceries,Cereal,2024-02-02,2024-02-11,9,417,Completed,Brazil,Bank Transfer,0.55,9,3753,2064,1689
+272,TX000271,Groceries,Cereal,2024-06-14,2024-06-18,5,355,Completed,Antarctica,Bank Transfer,0.55,4,1775,976,799
+273,TX000272,Books,Children's Book,2024-06-24,2024-06-28,1,57,Completed,Brazil,Cash,0.6,4,57,34,23
+274,TX000273,Electronics,Laptop,2024-08-13,2024-08-25,8,10,Returned,China,Credit Card,0.85,12,80,68,12
+275,TX000274,Electronics,Tablet,2024-12-06,2024-12-13,3,63,Returned,China,Credit Card,0.7,7,189,132,57
+276,TX000275,Apparel,Sneakers,2024-12-01,2024-12-10,2,730,Completed,Brazil,Credit Card,0.75,9,1460,1095,365
+277,TX000276,Groceries,Rice,2024-03-08,2024-03-15,10,241,Completed,Antarctica,Credit Card,0.6,7,2410,1446,964
+278,TX000277,Electronics,Tablet,2024-03-02,2024-03-15,7,720,Completed,Brazil,Credit Card,0.7,13,5040,3528,1512
+279,TX000278,Apparel,Sneakers,2024-03-09,2024-03-20,3,80,Completed,Antarctica,Bank Transfer,0.75,11,240,180,60
+280,TX000279,Books,Children's Book,2024-04-21,2024-04-27,2,928,Completed,Brazil,Mobile Money,0.6,6,1856,1114,742
+281,TX000280,Books,Children's Book,2024-06-28,2024-07-11,7,332,Completed,United Kingdom,Bank Transfer,0.6,13,2324,1394,930
+282,TX000281,Electronics,Tablet,2024-04-15,2024-04-18,9,631,Returned,Antarctica,Credit Card,0.7,3,5679,3975,1704
+283,TX000282,Groceries,Rice,2024-05-03,2024-05-07,8,663,Returned,Antarctica,Cash,0.6,4,5304,3182,2122
+284,TX000283,Home Decor,Vase,2024-12-15,2024-12-20,3,791,Completed,China,Mobile Money,0.75,5,2373,1780,593
+285,TX000284,Books,Biography,2024-11-17,2024-11-20,9,795,Returned,China,Bank Transfer,0.55,3,7155,3935,3220
+286,TX000285,Electronics,Tablet,2024-02-10,2024-02-24,9,953,Returned,Brazil,Cash,0.7,14,8577,6004,2573
+287,TX000286,Home Decor,Wall Art,2024-10-27,2024-11-10,2,327,Returned,Antarctica,Cash,0.7,14,654,458,196
+288,TX000287,Books,Cookbook,2024-01-29,2024-02-02,5,692,Completed,Antarctica,Credit Card,0.65,4,3460,2249,1211
+289,TX000288,Electronics,Laptop,2024-12-25,2025-01-01,1,177,Returned,China,Credit Card,0.85,7,177,150,27
+290,TX000289,Books,Biography,2024-03-26,2024-04-08,6,139,Returned,Antarctica,Bank Transfer,0.55,13,834,459,375
+291,TX000290,Books,Non-Fiction,2024-07-07,2024-07-17,3,271,Returned,United Kingdom,Mobile Money,0.5,10,813,407,406
+292,TX000291,Electronics,Laptop,2024-09-17,2024-09-20,1,55,Completed,United Kingdom,Bank Transfer,0.85,3,55,47,8
+293,TX000292,Electronics,Headphones,2024-07-05,2024-07-18,7,952,Completed,Brazil,Mobile Money,0.65,13,6664,4332,2332
+294,TX000293,Electronics,Camera,2024-07-09,2024-07-15,2,524,Completed,Antarctica,Credit Card,0.8,6,1048,838,210
+295,TX000294,Apparel,Dress,2024-05-05,2024-05-09,3,16,Completed,China,Cash,0.7,4,48,34,14
+296,TX000295,Books,Biography,2024-11-21,2024-11-25,1,983,Returned,United States,Credit Card,0.55,4,983,541,442
+297,TX000296,Electronics,Laptop,2024-12-20,2024-12-31,5,105,Returned,Brazil,Cash,0.85,11,525,446,79
+298,TX000297,Groceries,Cereal,2024-08-22,2024-09-05,2,604,Completed,Brazil,Mobile Money,0.55,14,1208,664,544
+299,TX000298,Groceries,Rice,2024-10-30,2024-11-09,10,73,Completed,China,Credit Card,0.6,10,730,438,292
+300,TX000299,Groceries,Cereal,2024-04-29,2024-05-14,2,976,Returned,Brazil,Bank Transfer,0.55,15,1952,1074,878
+301,TX000300,Electronics,Smartphone,2024-03-21,2024-03-24,5,856,Completed,Antarctica,Credit Card,0.75,3,4280,3210,1070
+302,TX000301,Books,Fiction,2024-12-12,2024-12-25,5,276,Completed,United Kingdom,Bank Transfer,0.5,13,1380,690,690
+303,TX000302,Groceries,Milk,2024-10-11,2024-10-23,9,265,Completed,Brazil,Cash,0.5,12,2385,1193,1192
+304,TX000303,Apparel,T-Shirt,2024-01-07,2024-01-12,1,860,Completed,United Kingdom,Credit Card,0.65,5,860,559,301
+305,TX000304,Apparel,Sneakers,2024-07-09,2024-07-20,2,606,Completed,Antarctica,Mobile Money,0.75,11,1212,909,303
+306,TX000305,Electronics,Smartphone,2024-08-24,2024-08-30,1,182,Returned,Antarctica,Credit Card,0.75,6,182,137,45
+307,TX000306,Groceries,Cereal,2025-06-18,2025-06-28,6,973,Completed,United Kingdom,Mobile Money,0.55,10,5838,3211,2627
+308,TX000307,Groceries,Cereal,2025-02-02,2025-02-08,2,947,Completed,China,Mobile Money,0.55,6,1894,1042,852
+309,TX000308,Apparel,Sneakers,2025-01-08,2025-01-21,1,713,Returned,China,Credit Card,0.75,13,713,535,178
+310,TX000309,Home Decor,Curtains,2025-06-03,2025-06-11,9,692,Returned,United Kingdom,Bank Transfer,0.65,8,6228,4048,2180
+311,TX000310,Books,Children's Book,2025-05-26,2025-06-06,7,305,Returned,Nigeria,Mobile Money,0.6,11,2135,1281,854
+312,TX000311,Electronics,Smartphone,2025-08-13,2025-08-18,7,501,Returned,China,Bank Transfer,0.75,5,3507,2630,877
+313,TX000312,Groceries,Milk,2025-06-07,2025-06-11,8,329,Completed,China,Mobile Money,0.5,4,2632,1316,1316
+314,TX000313,Apparel,Sneakers,2025-01-08,2025-01-15,9,785,Completed,United States,Bank Transfer,0.75,7,7065,5299,1766
+315,TX000314,Home Decor,Table Lamp,2025-09-02,2025-09-16,2,530,Returned,China,Credit Card,0.75,14,1060,795,265
+316,TX000315,Home Decor,Curtains,2025-12-04,2025-12-13,3,799,Completed,United Kingdom,Bank Transfer,0.65,9,2397,1558,839
+317,TX000316,Home Decor,Table Lamp,2025-07-13,2025-07-18,10,974,Completed,China,Credit Card,0.75,5,9740,7305,2435
+318,TX000317,Books,Non-Fiction,2025-06-27,2025-07-02,3,179,Completed,United Kingdom,Bank Transfer,0.5,5,537,269,268
+319,TX000318,Books,Non-Fiction,2025-03-09,2025-03-14,4,49,Returned,United States,Credit Card,0.5,5,196,98,98
+320,TX000319,Groceries,Milk,2025-06-19,2025-06-25,7,409,Completed,Nigeria,Cash,0.5,6,2863,1432,1431
+321,TX000320,Home Decor,Curtains,2025-11-17,2025-11-23,4,149,Completed,United Kingdom,Cash,0.65,6,596,387,209
+322,TX000321,Apparel,Jeans,2025-08-06,2025-08-12,5,285,Completed,Australia,Bank Transfer,0.7,6,1425,998,427
+323,TX000322,Apparel,Jeans,2025-05-16,2025-05-22,10,434,Completed,China,Mobile Money,0.7,6,4340,3038,1302
+324,TX000323,Apparel,T-Shirt,2025-07-01,2025-07-07,7,195,Completed,Nigeria,Bank Transfer,0.65,6,1365,887,478
+325,TX000324,Home Decor,Wall Art,2025-07-17,2025-07-26,4,432,Completed,China,Mobile Money,0.7,9,1728,1210,518
+326,TX000325,Electronics,Smartphone,2025-07-27,2025-08-02,2,708,Returned,Nigeria,Mobile Money,0.75,6,1416,1062,354
+327,TX000326,Books,Children's Book,2025-12-17,2025-12-26,3,868,Completed,United Kingdom,Credit Card,0.6,9,2604,1562,1042
+328,TX000327,Apparel,Jacket,2025-12-16,2025-12-27,1,130,Returned,Australia,Mobile Money,0.8,11,130,104,26
+329,TX000328,Apparel,T-Shirt,2025-12-13,2025-12-28,3,744,Returned,United States,Bank Transfer,0.65,15,2232,1451,781
+330,TX000329,Books,Biography,2025-04-13,2025-04-17,1,62,Returned,Nigeria,Mobile Money,0.55,4,62,34,28
+331,TX000330,Home Decor,Curtains,2025-08-18,2025-08-27,9,385,Returned,Nigeria,Cash,0.65,9,3465,2252,1213
+332,TX000331,Apparel,T-Shirt,2025-12-12,2025-12-13,5,465,Completed,Nigeria,Mobile Money,0.65,1,2325,1511,814
+333,TX000332,Electronics,Camera,2025-04-15,2025-04-20,2,280,Completed,Nigeria,Credit Card,0.8,5,560,448,112
+334,TX000333,Books,Non-Fiction,2025-03-06,2025-03-16,5,536,Returned,United States,Bank Transfer,0.5,10,2680,1340,1340
+335,TX000334,Apparel,Jacket,2025-10-15,2025-10-19,9,754,Completed,China,Cash,0.8,4,6786,5429,1357
+336,TX000335,Groceries,Milk,2025-08-09,2025-08-14,5,292,Returned,Nigeria,Cash,0.5,5,1460,730,730
+337,TX000336,Home Decor,Table Lamp,2025-08-12,2025-08-21,1,521,Returned,United States,Bank Transfer,0.75,9,521,391,130
+338,TX000337,Books,Biography,2025-12-09,2025-12-10,5,630,Completed,Australia,Bank Transfer,0.55,1,3150,1733,1417
+339,TX000338,Books,Non-Fiction,2025-04-28,2025-05-01,10,678,Completed,China,Bank Transfer,0.5,3,6780,3390,3390
+340,TX000339,Books,Non-Fiction,2025-06-26,2025-07-04,7,569,Completed,China,Bank Transfer,0.5,8,3983,1992,1991
+341,TX000340,Groceries,Milk,2025-11-27,2025-12-03,9,185,Returned,Australia,Mobile Money,0.5,6,1665,833,832
+342,TX000341,Apparel,Jacket,2025-02-22,2025-02-24,8,405,Completed,United States,Credit Card,0.8,2,3240,2592,648
+343,TX000342,Groceries,Milk,2025-04-10,2025-04-18,10,923,Completed,United Kingdom,Cash,0.5,8,9230,4615,4615
+344,TX000343,Groceries,Cereal,2025-06-03,2025-06-07,10,325,Returned,Nigeria,Bank Transfer,0.55,4,3250,1788,1462
+345,TX000344,Groceries,Juice,2025-10-06,2025-10-11,6,564,Completed,Australia,Credit Card,0.55,5,3384,1861,1523
+346,TX000345,Apparel,Jeans,2025-06-21,2025-06-28,2,236,Returned,Australia,Mobile Money,0.7,7,472,330,142
+347,TX000346,Apparel,T-Shirt,2025-11-03,2025-11-10,1,741,Completed,United Kingdom,Cash,0.65,7,741,482,259
+348,TX000347,Electronics,Headphones,2025-09-11,2025-09-17,6,992,Returned,United Kingdom,Mobile Money,0.65,6,5952,3869,2083
+349,TX000348,Groceries,Cereal,2025-09-20,2025-09-21,5,55,Completed,Australia,Bank Transfer,0.55,1,275,151,124
+350,TX000349,Books,Biography,2025-03-26,2025-04-04,7,216,Returned,China,Credit Card,0.55,9,1512,832,680
+351,TX000350,Apparel,Jacket,2025-12-20,2025-12-22,3,375,Returned,United States,Cash,0.8,2,1125,900,225
+352,TX000351,Apparel,T-Shirt,2025-02-14,2025-02-24,10,503,Returned,China,Bank Transfer,0.65,10,5030,3270,1760
+353,TX000352,Groceries,Juice,2025-06-02,2025-06-09,6,974,Completed,United Kingdom,Credit Card,0.55,7,5844,3214,2630
+354,TX000353,Groceries,Cereal,2025-07-25,2025-08-01,3,486,Completed,United Kingdom,Bank Transfer,0.55,7,1458,802,656
+355,TX000354,Electronics,Laptop,2025-10-17,2025-10-22,5,803,Completed,Nigeria,Credit Card,0.85,5,4015,3413,602
+356,TX000355,Groceries,Cereal,2025-07-25,2025-07-30,4,176,Returned,Australia,Cash,0.55,5,704,387,317
+357,TX000356,Groceries,Milk,2025-03-16,2025-03-29,4,468,Returned,United Kingdom,Mobile Money,0.5,13,1872,936,936
+358,TX000357,Home Decor,Table Lamp,2025-04-28,2025-05-03,3,788,Completed,United Kingdom,Credit Card,0.75,5,2364,1773,591
+359,TX000358,Apparel,Jacket,2025-02-12,2025-02-13,8,509,Completed,Nigeria,Credit Card,0.8,1,4072,3258,814
+360,TX000359,Home Decor,Curtains,2025-02-04,2025-02-19,2,530,Returned,Australia,Bank Transfer,0.65,15,1060,689,371
+361,TX000360,Home Decor,Table Lamp,2025-04-12,2025-04-20,7,744,Completed,China,Credit Card,0.75,8,5208,3906,1302
+362,TX000361,Groceries,Milk,2025-08-23,2025-09-03,4,444,Returned,Nigeria,Mobile Money,0.5,11,1776,888,888
+363,TX000362,Groceries,Juice,2025-07-20,2025-07-28,7,474,Completed,China,Mobile Money,0.55,8,3318,1825,1493
+364,TX000363,Electronics,Headphones,2025-10-01,2025-10-06,8,731,Completed,United States,Bank Transfer,0.65,5,5848,3801,2047
+365,TX000364,Books,Fiction,2025-05-27,2025-06-03,2,288,Completed,United States,Bank Transfer,0.5,7,576,288,288
+366,TX000365,Apparel,Jacket,2025-12-16,2025-12-31,8,179,Returned,Nigeria,Cash,0.8,15,1432,1146,286
+367,TX000366,Books,Biography,2025-03-09,2025-03-14,6,788,Completed,United Kingdom,Bank Transfer,0.55,5,4728,2600,2128
+368,TX000367,Apparel,T-Shirt,2025-08-14,2025-08-16,3,949,Completed,Nigeria,Cash,0.65,2,2847,1851,996
+369,TX000368,Books,Non-Fiction,2025-11-16,2025-11-25,8,137,Completed,China,Mobile Money,0.5,9,1096,548,548
+370,TX000369,Electronics,Headphones,2025-08-26,2025-08-29,2,968,Returned,Australia,Bank Transfer,0.65,3,1936,1258,678
+371,TX000370,Groceries,Juice,2025-09-13,2025-09-22,9,605,Returned,China,Bank Transfer,0.55,9,5445,2995,2450
+372,TX000371,Groceries,Cereal,2025-10-02,2025-10-12,5,50,Returned,United States,Credit Card,0.55,10,250,138,112
+373,TX000372,Electronics,Smartphone,2025-12-12,2025-12-23,9,647,Completed,United Kingdom,Cash,0.75,11,5823,4367,1456
+374,TX000373,Apparel,Jacket,2025-05-13,2025-05-16,10,253,Completed,United Kingdom,Credit Card,0.8,3,2530,2024,506
+375,TX000374,Books,Children's Book,2025-06-13,2025-06-20,10,525,Returned,United Kingdom,Bank Transfer,0.6,7,5250,3150,2100
+376,TX000375,Apparel,Jeans,2025-02-16,2025-02-22,6,678,Returned,Australia,Bank Transfer,0.7,6,4068,2848,1220
+377,TX000376,Apparel,Jeans,2025-09-05,2025-09-07,6,117,Completed,United States,Mobile Money,0.7,2,702,491,211
+378,TX000377,Apparel,Jeans,2025-02-13,2025-02-27,3,262,Returned,China,Credit Card,0.7,14,786,550,236
+379,TX000378,Groceries,Juice,2025-07-10,2025-07-18,8,360,Returned,China,Cash,0.55,8,2880,1584,1296
+380,TX000379,Groceries,Milk,2025-10-22,2025-10-23,10,279,Completed,United Kingdom,Bank Transfer,0.5,1,2790,1395,1395
+381,TX000380,Books,Non-Fiction,2025-01-18,2025-01-21,4,801,Completed,China,Mobile Money,0.5,3,3204,1602,1602
+382,TX000381,Home Decor,Table Lamp,2025-11-28,2025-12-02,4,346,Returned,Australia,Cash,0.75,4,1384,1038,346
+383,TX000382,Apparel,Jeans,2025-02-07,2025-02-18,5,215,Returned,Nigeria,Credit Card,0.7,11,1075,753,322
+384,TX000383,Electronics,Laptop,2025-04-17,2025-04-22,9,860,Completed,United States,Bank Transfer,0.85,5,7740,6579,1161
+385,TX000384,Apparel,Sneakers,2025-02-07,2025-02-16,2,461,Returned,United Kingdom,Credit Card,0.75,9,922,692,230
+386,TX000385,Groceries,Cereal,2025-11-27,2025-12-06,7,579,Completed,Australia,Bank Transfer,0.55,9,4053,2229,1824
+387,TX000386,Electronics,Smartphone,2025-10-19,2025-10-23,3,982,Returned,Australia,Bank Transfer,0.75,4,2946,2210,736
+388,TX000387,Groceries,Juice,2025-07-04,2025-07-11,2,969,Completed,Nigeria,Bank Transfer,0.55,7,1938,1066,872
+389,TX000388,Books,Fiction,2025-01-22,2025-01-29,6,563,Completed,Australia,Bank Transfer,0.5,7,3378,1689,1689
+390,TX000389,Apparel,Jeans,2025-08-12,2025-08-22,7,894,Completed,China,Mobile Money,0.7,10,6258,4381,1877
+391,TX000390,Home Decor,Table Lamp,2025-08-12,2025-08-13,8,177,Completed,Australia,Mobile Money,0.75,1,1416,1062,354
+392,TX000391,Books,Children's Book,2025-12-28,2025-12-30,9,455,Completed,United States,Cash,0.6,2,4095,2457,1638
+393,TX000392,Apparel,Jeans,2025-03-21,2025-03-30,6,565,Completed,United Kingdom,Bank Transfer,0.7,9,3390,2373,1017
+394,TX000393,Electronics,Headphones,2025-09-24,2025-10-01,3,565,Completed,Nigeria,Mobile Money,0.65,7,1695,1102,593
+395,TX000394,Apparel,Sneakers,2025-08-26,2025-08-27,10,572,Completed,Nigeria,Credit Card,0.75,1,5720,4290,1430
+396,TX000395,Books,Children's Book,2025-03-02,2025-03-09,9,616,Returned,United Kingdom,Bank Transfer,0.6,7,5544,3326,2218
+397,TX000396,Books,Biography,2025-04-27,2025-05-04,1,692,Returned,China,Credit Card,0.55,7,692,381,311
+398,TX000397,Books,Non-Fiction,2025-07-23,2025-07-31,6,366,Completed,Australia,Bank Transfer,0.5,8,2196,1098,1098
+399,TX000398,Books,Fiction,2025-01-04,2025-01-11,2,132,Returned,China,Cash,0.5,7,264,132,132
+400,TX000399,Electronics,Smartphone,2025-01-21,2025-02-05,1,102,Returned,Australia,Credit Card,0.75,15,102,77,25
+401,TX000400,Apparel,Sneakers,2025-10-09,2025-10-19,5,644,Completed,Nigeria,Cash,0.75,10,3220,2415,805
+402,TX000401,Home Decor,Vase,2025-03-12,2025-03-18,7,171,Returned,United Kingdom,Mobile Money,0.75,6,1197,898,299
+403,TX000402,Apparel,Jacket,2025-09-01,2025-09-03,8,204,Returned,Nigeria,Mobile Money,0.8,2,1632,1306,326
+404,TX000403,Groceries,Juice,2025-11-14,2025-11-24,1,410,Returned,United Kingdom,Credit Card,0.55,10,410,226,184
+405,TX000404,Groceries,Milk,2025-05-05,2025-05-08,2,874,Completed,Australia,Cash,0.5,3,1748,874,874
+406,TX000405,Books,Non-Fiction,2025-02-19,2025-02-23,7,855,Returned,China,Mobile Money,0.5,4,5985,2993,2992
+407,TX000406,Home Decor,Wall Art,2025-04-06,2025-04-13,1,386,Completed,Australia,Credit Card,0.7,7,386,270,116
+408,TX000407,Books,Biography,2025-03-16,2025-03-27,9,309,Returned,United States,Bank Transfer,0.55,11,2781,1530,1251
+409,TX000408,Home Decor,Vase,2025-02-21,2025-03-03,3,97,Completed,China,Mobile Money,0.75,10,291,218,73
+410,TX000409,Books,Biography,2025-11-09,2025-11-20,4,180,Returned,United Kingdom,Bank Transfer,0.55,11,720,396,324
+411,TX000410,Apparel,Sneakers,2025-06-28,2025-07-04,1,187,Returned,Australia,Credit Card,0.75,6,187,140,47
+412,TX000411,Home Decor,Table Lamp,2025-09-26,2025-10-04,9,286,Returned,Nigeria,Bank Transfer,0.75,8,2574,1931,643
+413,TX000412,Home Decor,Vase,2025-01-18,2025-01-31,6,541,Returned,Australia,Mobile Money,0.75,13,3246,2435,811
+414,TX000413,Books,Children's Book,2025-07-12,2025-07-20,8,779,Completed,China,Cash,0.6,8,6232,3739,2493
+415,TX000414,Electronics,Laptop,2025-09-09,2025-09-11,4,249,Returned,Australia,Mobile Money,0.85,2,996,847,149
+416,TX000415,Electronics,Headphones,2025-07-16,2025-07-29,2,146,Returned,United States,Bank Transfer,0.65,13,292,190,102
+417,TX000416,Groceries,Cereal,2025-01-08,2025-01-21,1,333,Returned,Nigeria,Mobile Money,0.55,13,333,183,150
+418,TX000417,Groceries,Milk,2025-08-28,2025-09-04,9,687,Returned,United States,Cash,0.5,7,6183,3092,3091
+419,TX000418,Apparel,Jacket,2025-07-09,2025-07-19,6,342,Completed,Nigeria,Cash,0.8,10,2052,1642,410
+420,TX000419,Home Decor,Table Lamp,2025-11-11,2025-11-16,6,461,Completed,China,Mobile Money,0.75,5,2766,2075,691
+421,TX000420,Home Decor,Wall Art,2025-02-19,2025-03-01,4,371,Returned,United Kingdom,Bank Transfer,0.7,10,1484,1039,445
+422,TX000421,Books,Biography,2025-02-10,2025-02-19,1,200,Returned,United Kingdom,Credit Card,0.55,9,200,110,90
+423,TX000422,Electronics,Smartphone,2025-02-06,2025-02-15,3,356,Completed,United Kingdom,Bank Transfer,0.75,9,1068,801,267
+424,TX000423,Books,Fiction,2025-03-04,2025-03-05,4,587,Completed,United States,Bank Transfer,0.5,1,2348,1174,1174
+425,TX000424,Books,Fiction,2025-06-27,2025-07-05,4,441,Completed,Nigeria,Mobile Money,0.5,8,1764,882,882
+426,TX000425,Books,Non-Fiction,2025-12-22,2025-12-31,8,953,Completed,United Kingdom,Cash,0.5,9,7624,3812,3812
+427,TX000426,Home Decor,Vase,2025-02-05,2025-02-14,10,356,Completed,United States,Bank Transfer,0.75,9,3560,2670,890
+428,TX000427,Apparel,Sneakers,2025-07-24,2025-07-27,9,855,Returned,Nigeria,Credit Card,0.75,3,7695,5771,1924
+429,TX000428,Books,Non-Fiction,2025-04-26,2025-05-10,1,320,Returned,Australia,Mobile Money,0.5,14,320,160,160
+430,TX000429,Apparel,Jacket,2025-12-20,2025-12-30,10,308,Returned,Australia,Bank Transfer,0.8,10,3080,2464,616
+431,TX000430,Apparel,Sneakers,2025-12-16,2025-12-29,8,259,Returned,United Kingdom,Cash,0.75,13,2072,1554,518
+432,TX000431,Apparel,Sneakers,2025-01-27,2025-01-29,8,684,Completed,United Kingdom,Cash,0.75,2,5472,4104,1368
+433,TX000432,Apparel,Jacket,2025-09-25,2025-09-30,6,993,Returned,United States,Mobile Money,0.8,5,5958,4766,1192
+434,TX000433,Home Decor,Curtains,2025-05-21,2025-05-27,1,773,Returned,Nigeria,Mobile Money,0.65,6,773,502,271
+435,TX000434,Electronics,Laptop,2025-01-06,2025-01-12,8,527,Returned,Australia,Bank Transfer,0.85,6,4216,3584,632
+436,TX000435,Apparel,Jacket,2025-12-01,2025-12-11,10,752,Completed,Australia,Mobile Money,0.8,10,7520,6016,1504
+437,TX000436,Groceries,Milk,2025-11-27,2025-12-04,1,821,Completed,United Kingdom,Mobile Money,0.5,7,821,411,410
+438,TX000437,Apparel,Jeans,2025-09-28,2025-10-04,9,733,Returned,China,Cash,0.7,6,6597,4618,1979
+439,TX000438,Groceries,Juice,2025-02-19,2025-02-25,7,471,Returned,Australia,Bank Transfer,0.55,6,3297,1813,1484
+440,TX000439,Home Decor,Curtains,2025-03-22,2025-03-29,2,566,Returned,China,Credit Card,0.65,7,1132,736,396
+441,TX000440,Apparel,Sneakers,2025-07-01,2025-07-08,1,284,Completed,China,Bank Transfer,0.75,7,284,213,71
+442,TX000441,Electronics,Smartphone,2025-08-17,2025-08-18,8,48,Completed,Nigeria,Bank Transfer,0.75,1,384,288,96
+443,TX000442,Apparel,Sneakers,2025-08-05,2025-08-11,3,262,Returned,Nigeria,Cash,0.75,6,786,590,196
+444,TX000443,Apparel,T-Shirt,2025-02-28,2025-03-10,8,733,Completed,Australia,Bank Transfer,0.65,10,5864,3812,2052
+445,TX000444,Apparel,Sneakers,2025-04-11,2025-04-14,8,258,Completed,United States,Mobile Money,0.75,3,2064,1548,516
+446,TX000445,Apparel,Sneakers,2025-03-26,2025-04-01,10,405,Completed,Nigeria,Bank Transfer,0.75,6,4050,3038,1012
+447,TX000446,Apparel,Jacket,2025-09-24,2025-09-25,6,252,Completed,Australia,Mobile Money,0.8,1,1512,1210,302
+448,TX000447,Home Decor,Curtains,2025-11-04,2025-11-10,10,85,Completed,United States,Cash,0.65,6,850,553,297
+449,TX000448,Home Decor,Curtains,2025-04-21,2025-04-25,9,67,Completed,Australia,Mobile Money,0.65,4,603,392,211
+450,TX000449,Apparel,Jeans,2025-06-04,2025-06-10,3,723,Completed,Australia,Bank Transfer,0.7,6,2169,1518,651
+451,TX000450,Home Decor,Vase,2025-04-15,2025-04-19,2,919,Completed,Australia,Credit Card,0.75,4,1838,1379,459
+452,TX000451,Electronics,Laptop,2025-08-02,2025-08-08,2,315,Completed,Nigeria,Bank Transfer,0.85,6,630,536,94
+453,TX000452,Electronics,Camera,2025-03-23,2025-03-29,3,561,Completed,Nigeria,Cash,0.8,6,1683,1346,337
+454,TX000453,Electronics,Smartphone,2025-06-26,2025-06-30,1,934,Completed,Nigeria,Mobile Money,0.75,4,934,701,233
+455,TX000454,Electronics,Laptop,2025-12-17,2025-12-22,1,979,Returned,Australia,Cash,0.85,5,979,832,147
+456,TX000455,Home Decor,Vase,2025-09-17,2025-09-23,1,805,Returned,United Kingdom,Cash,0.75,6,805,604,201
+457,TX000456,Books,Fiction,2025-01-09,2025-01-16,3,319,Completed,Australia,Bank Transfer,0.5,7,957,479,478
+458,TX000457,Books,Children's Book,2025-05-02,2025-05-12,4,872,Completed,China,Cash,0.6,10,3488,2093,1395
+459,TX000458,Groceries,Juice,2025-03-12,2025-03-16,3,154,Returned,China,Cash,0.55,4,462,254,208
+460,TX000459,Electronics,Smartphone,2025-07-04,2025-07-06,10,674,Returned,United Kingdom,Credit Card,0.75,2,6740,5055,1685
+461,TX000460,Books,Fiction,2025-09-25,2025-09-30,8,203,Completed,United States,Credit Card,0.5,5,1624,812,812
+462,TX000461,Home Decor,Wall Art,2025-04-12,2025-04-18,5,608,Returned,Australia,Bank Transfer,0.7,6,3040,2128,912
+463,TX000462,Home Decor,Curtains,2025-04-21,2025-04-25,5,664,Returned,Nigeria,Credit Card,0.65,4,3320,2158,1162
+464,TX000463,Home Decor,Curtains,2025-05-25,2025-06-06,9,164,Returned,United States,Mobile Money,0.65,12,1476,959,517
+465,TX000464,Apparel,Sneakers,2025-01-26,2025-01-29,4,200,Completed,United Kingdom,Bank Transfer,0.75,3,800,600,200
+466,TX000465,Groceries,Milk,2025-05-16,2025-05-25,4,959,Completed,China,Cash,0.5,9,3836,1918,1918
+467,TX000466,Groceries,Milk,2025-10-12,2025-10-15,3,960,Completed,United States,Bank Transfer,0.5,3,2880,1440,1440
+468,TX000467,Groceries,Juice,2025-08-09,2025-08-13,1,269,Completed,China,Mobile Money,0.55,4,269,148,121
+469,TX000468,Electronics,Headphones,2025-01-23,2025-02-01,9,498,Completed,Australia,Bank Transfer,0.65,9,4482,2913,1569
+470,TX000469,Apparel,Jacket,2025-03-20,2025-03-27,6,662,Completed,China,Bank Transfer,0.8,7,3972,3178,794
+471,TX000470,Groceries,Milk,2025-01-24,2025-02-03,1,909,Returned,Nigeria,Mobile Money,0.5,10,909,455,454
+472,TX000471,Home Decor,Vase,2025-12-21,2025-12-24,8,189,Completed,Australia,Cash,0.75,3,1512,1134,378
+473,TX000472,Groceries,Cereal,2025-04-23,2025-05-02,4,689,Returned,United Kingdom,Credit Card,0.55,9,2756,1516,1240
+474,TX000473,Books,Children's Book,2025-09-21,2025-09-28,9,485,Returned,China,Cash,0.6,7,4365,2619,1746
+475,TX000474,Groceries,Cereal,2025-09-09,2025-09-11,2,31,Returned,United States,Mobile Money,0.55,2,62,34,28
+476,TX000475,Books,Biography,2025-09-12,2025-09-14,6,806,Completed,Nigeria,Mobile Money,0.55,2,4836,2660,2176
+477,TX000476,Home Decor,Curtains,2025-10-08,2025-10-10,5,720,Completed,Australia,Cash,0.65,2,3600,2340,1260
+478,TX000477,Home Decor,Curtains,2025-07-17,2025-07-23,2,420,Completed,United Kingdom,Bank Transfer,0.65,6,840,546,294
+479,TX000478,Groceries,Juice,2025-12-16,2025-12-26,3,10,Completed,Nigeria,Bank Transfer,0.55,10,30,17,13
+480,TX000479,Books,Fiction,2025-10-23,2025-11-02,1,950,Completed,United Kingdom,Credit Card,0.5,10,950,475,475
+481,TX000480,Apparel,T-Shirt,2025-02-28,2025-03-06,7,996,Completed,United States,Mobile Money,0.65,6,6972,4532,2440
+482,TX000481,Books,Biography,2025-02-01,2025-02-05,4,439,Completed,China,Cash,0.55,4,1756,966,790
+483,TX000482,Books,Biography,2025-01-03,2025-01-10,9,727,Completed,Australia,Mobile Money,0.55,7,6543,3599,2944
+484,TX000483,Electronics,Headphones,2025-02-16,2025-02-20,5,314,Completed,Nigeria,Cash,0.65,4,1570,1021,549
+485,TX000484,Home Decor,Table Lamp,2025-09-20,2025-09-24,8,419,Returned,Australia,Bank Transfer,0.75,4,3352,2514,838
+486,TX000485,Books,Children's Book,2025-11-26,2025-12-05,5,900,Returned,United Kingdom,Bank Transfer,0.6,9,4500,2700,1800
+487,TX000486,Groceries,Cereal,2025-11-27,2025-12-03,7,444,Returned,United Kingdom,Bank Transfer,0.55,6,3108,1709,1399
+488,TX000487,Groceries,Cereal,2025-06-06,2025-06-09,5,615,Returned,United Kingdom,Mobile Money,0.55,3,3075,1691,1384
+489,TX000488,Books,Non-Fiction,2025-12-15,2025-12-16,7,595,Completed,Australia,Credit Card,0.5,1,4165,2083,2082
+490,TX000489,Home Decor,Wall Art,2025-01-03,2025-01-12,1,669,Completed,Australia,Credit Card,0.7,9,669,468,201
+491,TX000490,Apparel,T-Shirt,2025-08-10,2025-08-13,9,967,Completed,Nigeria,Credit Card,0.65,3,8703,5657,3046
+492,TX000491,Electronics,Smartphone,2025-04-12,2025-04-18,5,874,Completed,Nigeria,Bank Transfer,0.75,6,4370,3278,1092
+493,TX000492,Groceries,Milk,2025-10-18,2025-10-25,6,124,Returned,Australia,Bank Transfer,0.5,7,744,372,372
+494,TX000493,Books,Children's Book,2025-10-26,2025-11-01,6,894,Returned,Nigeria,Mobile Money,0.6,6,5364,3218,2146
+495,TX000494,Apparel,Jeans,2025-05-23,2025-05-26,4,740,Completed,United Kingdom,Cash,0.7,3,2960,2072,888
+496,TX000495,Home Decor,Wall Art,2025-09-16,2025-09-19,10,741,Returned,United States,Bank Transfer,0.7,3,7410,5187,2223
+497,TX000496,Electronics,Smartphone,2025-02-21,2025-03-02,1,474,Returned,Nigeria,Cash,0.75,9,474,356,118
+498,TX000497,Home Decor,Table Lamp,2025-02-03,2025-02-08,7,811,Returned,China,Mobile Money,0.75,5,5677,4258,1419
+499,TX000498,Groceries,Cereal,2025-03-25,2025-03-29,4,247,Completed,Nigeria,Bank Transfer,0.55,4,988,543,445
+500,TX000499,Home Decor,Vase,2025-03-25,2025-04-05,3,774,Returned,United States,Credit Card,0.75,11,2322,1742,580
+501,TX000500,Apparel,Jacket,2025-04-06,2025-04-12,5,63,Completed,United Kingdom,Bank Transfer,0.8,6,315,252,63
+502,TX000501,Home Decor,Vase,2025-04-17,2025-04-23,1,30,Returned,Nigeria,Mobile Money,0.75,6,30,23,7
+503,TX000502,Electronics,Smartphone,2025-10-01,2025-10-03,7,149,Returned,Australia,Cash,0.75,2,1043,782,261
+504,TX000503,Home Decor,Curtains,2025-01-05,2025-01-06,4,212,Completed,China,Mobile Money,0.65,1,848,551,297
+505,TX000504,Groceries,Juice,2025-01-12,2025-01-27,10,639,Returned,United States,Bank Transfer,0.55,15,6390,3515,2875
+506,TX000505,Books,Children's Book,2025-01-25,2025-01-26,7,785,Completed,United States,Credit Card,0.6,1,5495,3297,2198
+507,TX000506,Apparel,Jeans,2025-09-15,2025-09-18,8,656,Completed,Australia,Bank Transfer,0.7,3,5248,3674,1574
+508,TX000507,Apparel,Jacket,2025-02-03,2025-02-11,3,703,Completed,United States,Cash,0.8,8,2109,1687,422
+509,TX000508,Books,Fiction,2025-10-06,2025-10-10,3,908,Returned,United States,Mobile Money,0.5,4,2724,1362,1362
+510,TX000509,Home Decor,Wall Art,2025-10-19,2025-10-31,7,50,Returned,China,Cash,0.7,12,350,245,105
+511,TX000510,Apparel,Jeans,2025-05-27,2025-06-04,10,723,Returned,United Kingdom,Cash,0.7,8,7230,5061,2169
+512,TX000511,Apparel,Jeans,2025-11-06,2025-11-12,7,568,Returned,United States,Bank Transfer,0.7,6,3976,2783,1193
+513,TX000512,Apparel,Jacket,2025-11-11,2025-11-26,6,250,Returned,China,Cash,0.8,15,1500,1200,300
+514,TX000513,Electronics,Laptop,2025-02-05,2025-02-06,4,572,Completed,China,Cash,0.85,1,2288,1945,343
+515,TX000514,Home Decor,Curtains,2025-01-21,2025-02-04,8,849,Returned,Australia,Credit Card,0.65,14,6792,4415,2377
+516,TX000515,Groceries,Cereal,2025-03-17,2025-03-20,8,858,Returned,United States,Credit Card,0.55,3,6864,3775,3089
+517,TX000516,Books,Children's Book,2025-07-06,2025-07-14,1,256,Completed,Nigeria,Bank Transfer,0.6,8,256,154,102
+518,TX000517,Electronics,Smartphone,2025-05-22,2025-05-29,8,453,Returned,United Kingdom,Credit Card,0.75,7,3624,2718,906
+519,TX000518,Groceries,Cereal,2025-06-14,2025-06-28,6,218,Returned,Nigeria,Mobile Money,0.55,14,1308,719,589
+520,TX000519,Books,Children's Book,2025-12-18,2025-12-27,7,481,Returned,United Kingdom,Bank Transfer,0.6,9,3367,2020,1347
+521,TX000520,Apparel,Sneakers,2025-04-09,2025-04-17,1,420,Completed,China,Cash,0.75,8,420,315,105
+522,TX000521,Books,Fiction,2025-08-02,2025-08-06,1,98,Returned,China,Bank Transfer,0.5,4,98,49,49
+523,TX000522,Home Decor,Table Lamp,2025-02-26,2025-03-05,1,444,Returned,China,Mobile Money,0.75,7,444,333,111
+524,TX000523,Books,Non-Fiction,2025-12-04,2025-12-10,5,858,Completed,United Kingdom,Bank Transfer,0.5,6,4290,2145,2145
+525,TX000524,Books,Biography,2025-09-05,2025-09-15,6,914,Completed,Australia,Bank Transfer,0.55,10,5484,3016,2468
+526,TX000525,Electronics,Laptop,2025-10-05,2025-10-19,5,163,Returned,China,Mobile Money,0.85,14,815,693,122
+527,TX000526,Groceries,Juice,2025-11-25,2025-12-05,9,811,Returned,Australia,Cash,0.55,10,7299,4014,3285
+528,TX000527,Groceries,Cereal,2025-11-05,2025-11-07,9,828,Completed,United Kingdom,Credit Card,0.55,2,7452,4099,3353
+529,TX000528,Home Decor,Wall Art,2025-02-18,2025-02-24,8,745,Returned,Nigeria,Cash,0.7,6,5960,4172,1788
+530,TX000529,Books,Biography,2025-09-04,2025-09-10,7,238,Completed,China,Mobile Money,0.55,6,1666,916,750
+531,TX000530,Electronics,Smartphone,2025-12-12,2025-12-22,1,159,Completed,China,Mobile Money,0.75,10,159,119,40
+532,TX000531,Groceries,Juice,2025-05-16,2025-05-20,10,102,Returned,China,Cash,0.55,4,1020,561,459
+533,TX000532,Groceries,Cereal,2025-12-06,2025-12-07,2,443,Completed,United States,Bank Transfer,0.55,1,886,487,399
+534,TX000533,Groceries,Milk,2025-02-23,2025-02-26,9,10,Completed,Australia,Bank Transfer,0.5,3,90,45,45
+535,TX000534,Home Decor,Vase,2025-10-12,2025-10-25,5,758,Returned,Australia,Credit Card,0.75,13,3790,2843,947
+536,TX000535,Electronics,Smartphone,2025-08-27,2025-08-28,10,541,Completed,United Kingdom,Mobile Money,0.75,1,5410,4058,1352
+537,TX000536,Home Decor,Wall Art,2025-08-21,2025-08-22,1,46,Completed,United Kingdom,Cash,0.7,1,46,32,14
+538,TX000537,Home Decor,Curtains,2025-07-19,2025-07-25,4,82,Returned,China,Mobile Money,0.65,6,328,213,115
+539,TX000538,Groceries,Cereal,2025-12-17,2025-12-23,9,891,Returned,China,Cash,0.55,6,8019,4410,3609
+540,TX000539,Books,Non-Fiction,2025-05-02,2025-05-04,4,578,Completed,Australia,Bank Transfer,0.5,2,2312,1156,1156
+541,TX000540,Electronics,Camera,2025-04-16,2025-04-20,4,152,Returned,China,Bank Transfer,0.8,4,608,486,122
+542,TX000541,Apparel,Jeans,2025-02-10,2025-02-11,3,288,Completed,Australia,Bank Transfer,0.7,1,864,605,259
+543,TX000542,Groceries,Cereal,2025-11-25,2025-12-03,1,321,Completed,United Kingdom,Mobile Money,0.55,8,321,177,144
+544,TX000543,Home Decor,Wall Art,2025-04-02,2025-04-12,7,356,Completed,United Kingdom,Credit Card,0.7,10,2492,1744,748
+545,TX000544,Electronics,Camera,2025-03-10,2025-03-21,2,944,Returned,China,Credit Card,0.8,11,1888,1510,378
+546,TX000545,Home Decor,Table Lamp,2025-12-17,2025-12-27,10,172,Completed,Nigeria,Credit Card,0.75,10,1720,1290,430
+547,TX000546,Apparel,Sneakers,2025-08-14,2025-08-16,7,70,Completed,United States,Bank Transfer,0.75,2,490,368,122
+548,TX000547,Electronics,Camera,2025-09-19,2025-09-22,2,722,Completed,China,Bank Transfer,0.8,3,1444,1155,289
+549,TX000548,Groceries,Juice,2025-12-11,2025-12-19,2,876,Returned,United States,Mobile Money,0.55,8,1752,964,788
+550,TX000549,Apparel,Sneakers,2025-05-10,2025-05-17,8,281,Completed,Nigeria,Cash,0.75,7,2248,1686,562
+551,TX000550,Electronics,Headphones,2025-04-10,2025-04-17,7,390,Returned,United States,Bank Transfer,0.65,7,2730,1775,955
+552,TX000551,Home Decor,Table Lamp,2025-10-04,2025-10-10,5,953,Completed,United Kingdom,Cash,0.75,6,4765,3574,1191
+553,TX000552,Home Decor,Curtains,2025-01-09,2025-01-21,6,323,Returned,United States,Mobile Money,0.65,12,1938,1260,678
+554,TX000553,Home Decor,Wall Art,2025-02-25,2025-03-01,3,380,Completed,United Kingdom,Bank Transfer,0.7,4,1140,798,342
+555,TX000554,Books,Fiction,2025-08-28,2025-09-05,10,509,Returned,United States,Mobile Money,0.5,8,5090,2545,2545
+556,TX000555,Groceries,Cereal,2025-03-27,2025-04-01,1,968,Completed,Nigeria,Cash,0.55,5,968,532,436
+557,TX000556,Books,Children's Book,2025-05-26,2025-06-01,2,151,Completed,Nigeria,Cash,0.6,6,302,181,121
+558,TX000557,Electronics,Camera,2025-08-19,2025-08-24,1,722,Completed,United States,Mobile Money,0.8,5,722,578,144
+559,TX000558,Apparel,Dress,2025-04-06,2025-10-06,2,894,Completed,United Kingdom,Credit Card,0.7,183,1788,1252,536
+560,TX000559,Home Decor,Cushion,2025-03-05,2025-03-10,1,900,Completed,Australia,Bank Transfer,0.65,5,900,585,315
+561,TX000560,Home Decor,Curtains,2025-05-28,2025-06-04,1,732,Returned,Brazil,Credit Card,0.65,7,732,476,256
